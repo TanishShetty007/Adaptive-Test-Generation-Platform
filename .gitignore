@@ -13,3 +13,6 @@ frontend/.next/
 # Env
 backend/.env
 frontend/.env.local
+
+# Logs
+*.log
