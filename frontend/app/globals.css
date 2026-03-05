@@ -1,0 +1,19 @@
+﻿@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+}
+
+body {
+  @apply min-h-screen antialiased;
+  color: #e9e7ff;
+  background-color: #06060d;
+  background-image:
+    radial-gradient(circle at 10% 10%, rgba(106, 90, 205, 0.24) 0, transparent 34%),
+    radial-gradient(circle at 90% 0%, rgba(30, 41, 89, 0.45) 0, transparent 40%),
+    linear-gradient(155deg, #03030a 0%, #090b1a 40%, #0d1026 100%);
+}
+
+

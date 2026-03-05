@@ -1,0 +1,361 @@
+Subject,Topic,Question,Option1,Option2,Option3,Option4,CorrectOption
+DSA,Arrays,What is the time complexity to access an element by index in an Array?,O(n),O(1),O(log n),O(n^2),2
+DSA,Arrays,Which of the following is a disadvantage of Arrays?,Fast access,Cache locality,Fixed size,Easy implementation,3
+DSA,Arrays,Arrays store elements in which kind of memory location?,Contiguous,Random,Linked,Tree-based,1
+DSA,Arrays,Time complexity to insert an element at the beginning of an Array?,O(1),O(n),O(log n),O(n^2),2
+DSA,Arrays,Which index is the first element of an array typically found at?,1,0,-1,Size-1,2
+DSA,Arrays,How do you find the length of an array in Python?,array.size(),len(array),array.length,size(array),2
+DSA,Arrays,Which operation is most efficient in an Array?,Insertion,Deletion,Access,Searching,3
+DSA,Arrays,What is a multidimensional array?,Array of strings,Array of arrays,Array of pointers,Linked List,2
+DSA,Arrays,"In C, if int array arr starts at 1000 and int is 4 bytes, where is arr[2]?",1004,1002,1008,1016,3
+DSA,Arrays,Which searching algorithm works best on a sorted array?,Linear Search,Binary Search,Hashing,Tree Search,2
+DSA,Linked Lists,What is a node in a Linked List comprised of?,Data only,Data and Reference,Reference only,Index and Data,2
+DSA,Linked Lists,Time complexity to insert a node at the start of a Linked List?,O(1),O(n),O(log n),O(n^2),1
+DSA,Linked Lists,Which Linked List allows traversal in both directions?,Singly,Circular,Doubly,Header,3
+DSA,Linked Lists,What is the last node of a Linked List called?,Head,Tail,Root,Leaf,2
+DSA,Linked Lists,"In a Singly Linked List, the last node points to?",Head,Previous node,Null,Random,3
+DSA,Linked Lists,Which principle is NOT used in Linked Lists?,Contiguous memory,Dynamic size,Pointers,Nodes,1
+DSA,Linked Lists,"To delete a node from the middle, you need reference to?",The node itself,The previous node,The head,The tail,2
+DSA,Linked Lists,A Circular Linked List has no?,Head,Tail,Null pointer,Data,3
+DSA,Linked Lists,Which is an application of Linked Lists?,Undo,Browser history,Polynomials,All of above,4
+DSA,Linked Lists,Accessing the Kth element in a Linked List takes?,O(1),O(k),O(log k),O(n^2),2
+DSA,Stacks,Which principle does a Stack follow?,FIFO,LIFO,LILO,FILO,2
+DSA,Stacks,Which operation adds an item to the Stack?,Pop,Peek,Push,Poll,3
+DSA,Stacks,Time complexity of Push and Pop operations?,O(n),O(1),O(log n),O(n^2),2
+DSA,Stacks,Which data structure manages recursion?,Queue,Tree,Stack,Graph,3
+DSA,Stacks,What happens if you Pop from an empty Stack?,Overflow,Underflow,Crash,Nothing,2
+DSA,Stacks,Which notation is evaluated using a Stack?,Infix,Prefix,Postfix,All of above,3
+DSA,Stacks,Balancing of symbols (parentheses) uses?,Queue,Stack,Tree,Graph,2
+DSA,Stacks,"In array-based Stack, what indicates overflow?",top == -1,top == 0,top == size - 1,top == null,3
+DSA,Stacks,Min number of queues to implement a Stack?,1,2,3,4,2
+DSA,Stacks,Undo mechanism in editors uses?,Heap,Stack,Queue,Tree,2
+DSA,Queues,Which principle does a Queue follow?,LIFO,FIFO,LILO,FILO,2
+DSA,Queues,Which operation removes an element from the Queue?,Enqueue,Dequeue,Push,Pop,2
+DSA,Queues,Where are elements added in a standard Queue?,Front,Rear,Middle,Random,2
+DSA,Queues,What is a Circular Queue?,No end,Rear connects to front,Two ends,Priority based,2
+DSA,Queues,Which DS is used in BFS?,Stack,Queue,Tree,Heap,2
+DSA,Queues,"If Front == Rear in a Queue, it usually means?",Full,Empty,1 element,Error,2
+DSA,Queues,A Deque allows insertion/deletion at?,Front only,Rear only,Both ends,Middle,3
+DSA,Queues,Time complexity of Enqueue?,O(n),O(1),O(log n),O(n^2),2
+DSA,Queues,Real-world example of a Queue?,Stack of plates,Printer spooling,Undo,Browser history,2
+DSA,Queues,Priority Queue elements are retrieved based on?,Time,Priority,Size,Random,2
+DSA,Trees,Top node of a tree is called?,Leaf,Root,Child,Parent,2
+DSA,Trees,Nodes with no children are called?,Roots,Leaves,Internal,Siblings,2
+DSA,Trees,Max children per node in Binary Tree?,1,2,3,Infinite,2
+DSA,Trees,"In BST, left child is always?",Greater than root,Equal to root,Smaller than root,Null,3
+DSA,Trees,Max nodes in binary tree of height 'h'?,2^h,2^(h+1) - 1,h^2,2*h,2
+DSA,Trees,Which traversal visits Root-Left-Right?,Inorder,Postorder,Preorder,Level Order,3
+DSA,Trees,Height of tree with only root?,0,1,2,-1,1
+DSA,Trees,Best DS for hierarchical data?,Array,LinkedList,Tree,Stack,3
+DSA,Trees,Which traversal yields sorted data in BST?,Preorder,Postorder,Inorder,BFS,3
+DSA,Trees,AVL trees are?,Heaps,Self-balancing BST,Queues,Unbalanced,2
+DSA,Graphs,A graph consists of?,Root/Leaves,Vertices/Edges,Nodes/Pointers,Rows/Cols,2
+DSA,Graphs,Algorithm for shortest path in unweighted graph?,DFS,BFS,Dijkstra,Prim,2
+DSA,Graphs,Graph with directed edges?,Undirected,Digraph,Tree,Cycle,2
+DSA,Graphs,Max edges in directed graph with n vertices?,n,n^2,n(n-1),n(n+1)/2,3
+DSA,Graphs,Representation using 2D array?,Adjacency List,Adjacency Matrix,Incidence Matrix,Edge List,2
+DSA,Graphs,DFS uses which DS?,Queue,Stack,Heap,Tree,2
+DSA,Graphs,Connected graph with no cycles?,Tree,Mesh,Star,Ring,1
+DSA,Graphs,Dijkstra's algorithm finds?,Sorting,Shortest Path,MST,Traversal,2
+DSA,Graphs,Topological sort applies to?,Cyclic Graph,DAG,Trees,Complete Graph,2
+DSA,Graphs,Degree of a vertex is?,Connected edges,Value,Paths,Height,1
+DSA,Sorting,Best average case time complexity?,Bubble,Insertion,Merge,Selection,3
+DSA,Sorting,Worst case complexity of Quick Sort?,O(n log n),O(n),O(n^2),O(1),3
+DSA,Sorting,Which sort is stable?,Quick,Heap,Merge,Selection,3
+DSA,Sorting,Bubble Sort involves?,Dividing,Swapping adjacent,Selecting min,Inserting,2
+DSA,Sorting,Merge Sort paradigm?,Greedy,DP,Divide & Conquer,Backtracking,3
+DSA,Sorting,Best case Insertion Sort?,O(n),O(n^2),O(1),O(log n),1
+DSA,Sorting,Heap Sort uses?,Stack,Queue,Binary Heap,BST,3
+DSA,Sorting,Fastest sort for random data typically?,Bubble,Quick,Selection,Insertion,2
+DSA,Sorting,Selection Sort repeatedly finds?,Max,Min,Median,Average,2
+DSA,Sorting,Not a comparison sort?,Merge,Quick,Radix,Heap,3
+DSA,Searching,Binary Search requires array to be?,Unsorted,Sorted,Hashed,Linked,2
+DSA,Searching,Time complexity of Binary Search?,O(n),O(log n),O(1),O(n^2),2
+DSA,Searching,Linear Search works on?,Sorted only,Unsorted only,Both,Neither,3
+DSA,Searching,Best case Linear Search?,O(n),O(1),O(log n),O(n^2),2
+DSA,Searching,Binary Search approach?,Greedy,Divide & Conquer,Backtracking,DP,2
+DSA,Searching,Steps for Binary Search on 1000 elements?,1000,100,10,1,3
+DSA,Searching,Faster for small unsorted arrays?,Binary,Linear,Jump,Exponential,2
+DSA,Searching,Interpolation search improves?,Linear,Binary,Hashing,Tree,2
+DSA,Searching,Sentinel Linear Search avoids?,Comparisons,Bound checks,Loops,Recursion,2
+DSA,Searching,Ternary Search divides array into?,2,3,4,1,2
+DSA,Recursion,Base case in recursion?,Complex part,Termination condition,Recursive call,Loop,2
+DSA,Recursion,Missing base case causes?,Fast exec,Stack Overflow,Correct result,Error,2
+DSA,Recursion,DS handling recursion?,Queue,Stack,Tree,Graph,2
+DSA,Recursion,Fibonacci calculation method?,Sorting,Recursion,Hashing,Searching,2
+DSA,Recursion,Factorial of 5?,24,120,60,25,2
+DSA,Recursion,Tail recursion optimized to?,Loops,Jumps,Calls,Nothing,1
+DSA,Recursion,Tower of Hanoi is?,Greedy,Recursion,Backtracking,DP,2
+DSA,Recursion,Binary Search implementation?,Loops only,Recursion only,Both possible,Neither,3
+DSA,Recursion,Indirect recursion?,Function calls self,"A calls B, B calls A",No calls,Calls main,2
+DSA,Recursion,Space complexity of depth 'd'?,O(1),O(d),O(n^2),O(log n),2
+DBMS,Intro to DBMS,What is a DBMS?,OS,Software to manage DB,Hardware,Language,2
+DBMS,Intro to DBMS,Example of DBMS?,Chrome,Excel,MySQL,Python,3
+DBMS,Intro to DBMS,Component of DBMS?,Data,Hardware,Users,All of above,4
+DBMS,Intro to DBMS,Disadvantage of File System?,Redundancy,Security,Isolation,All of above,4
+DBMS,Intro to DBMS,Abstraction level hiding physical storage?,Physical,Logical,View,External,1
+DBMS,Intro to DBMS,Schema is?,Data,Structure of DB,Query,User,2
+DBMS,Intro to DBMS,DML stands for?,Data Modeling Lang,Data Manipulation Lang,Data Management,None,2
+DBMS,Intro to DBMS,DDL stands for?,Data Definition Lang,Data Derivation Lang,Daily Data Log,None,1
+DBMS,Intro to DBMS,Who manages the DBMS?,Programmer,End User,DBA,Tester,3
+DBMS,Intro to DBMS,Logical independence means?,Change physical without logical,Change logical without view,Change view,None,2
+DBMS,ER Model,ER stands for?,Entity Relation,Entity Relationship,Entry Relation,None,2
+DBMS,ER Model,Rectangle represents?,Attribute,Entity Set,Relationship,Key,2
+DBMS,ER Model,Ellipse represents?,Entity,Attribute,Relation,Key,2
+DBMS,ER Model,Diamond represents?,Entity,Attribute,Relationship,Weak Entity,3
+DBMS,ER Model,Double line indicates?,Partial participation,Total participation,Many-to-Many,Key,2
+DBMS,ER Model,Attribute that creates a key?,Composite,Derived,Prime,Multi-valued,3
+DBMS,ER Model,Dashed ellipse?,Key,Derived Attribute,Multivalued,Composite,2
+DBMS,ER Model,Double ellipse?,Key,Derived,Multivalued Attribute,Composite,3
+DBMS,ER Model,Weak entity is identified by?,Primary Key,Foreign Key,Partial Key,Super Key,3
+DBMS,ER Model,Degree of relationship?,Number of entities,Number of attributes,Number of rows,None,1
+DBMS,Relational Model,Relational model uses?,Trees,Graphs,Tables,Objects,3
+DBMS,Relational Model,Row in a table is called?,Attribute,Tuple,Domain,Degree,2
+DBMS,Relational Model,Column in a table is called?,Attribute,Tuple,Degree,Cardinality,1
+DBMS,Relational Model,Number of tuples is?,Degree,Cardinality,Domain,Schema,2
+DBMS,Relational Model,Number of attributes is?,Degree,Cardinality,Row,Key,1
+DBMS,Relational Model,Value 'NULL' represents?,Zero,Space,Unknown,Error,3
+DBMS,Relational Model,Key uniquely identifying a tuple?,Foreign,Primary,Candidate,Super,2
+DBMS,Relational Model,Referential integrity constraint uses?,Primary Key,Foreign Key,Super Key,Candidate Key,2
+DBMS,Relational Model,Relation is another term for?,Row,Column,Table,Key,3
+DBMS,Relational Model,Domain constraint refers to?,Row limit,Column values,Table size,None,2
+DBMS,SQL Basics,Command to fetch data?,GET,FETCH,SELECT,PULL,3
+DBMS,SQL Basics,Command to remove all data but keep structure?,DELETE,DROP,TRUNCATE,REMOVE,3
+DBMS,SQL Basics,DELETE is which type?,DDL,DML,DCL,TCL,2
+DBMS,SQL Basics,CREATE is which type?,DDL,DML,DCL,TCL,1
+DBMS,SQL Basics,Wildcard for multiple characters?,*,%,?,_,2
+DBMS,SQL Basics,Filter rows using?,GROUP BY,ORDER BY,WHERE,HAVING,3
+DBMS,SQL Basics,Remove duplicates?,UNIQUE,DISTINCT,DIFFERENT,SINGLE,2
+DBMS,SQL Basics,Aggregate function for total?,ADD,SUM,TOTAL,COUNT,2
+DBMS,SQL Basics,Combine tables?,MERGE,JOIN,COMBINE,LINK,2
+DBMS,SQL Basics,Sort result?,SORT BY,ORDER BY,ALIGN,GROUP BY,2
+DBMS,Normalization,Goal of Normalization?,Redundancy reduction,Faster Query,Security,Backup,1
+DBMS,Normalization,1NF requires?,Atomic values,No partial dependency,No transitive,None,1
+DBMS,Normalization,2NF requires?,1NF + No partial dependency,1NF only,Atomic values,3NF,1
+DBMS,Normalization,3NF requires?,2NF + No transitive,2NF + Atomic,No partial,BCNF,1
+DBMS,Normalization,BCNF is stronger than?,1NF,2NF,3NF,4NF,3
+DBMS,Normalization,Functional Dependency A->B means?,A determines B,B determines A,A equals B,None,1
+DBMS,Normalization,Transitive dependency?,"A->B, B->C",A->B,A->A,None,1
+DBMS,Normalization,Partial dependency occurs when?,Non-prime depends on part of key,Depends on full key,No key,None,1
+DBMS,Normalization,Which form deals with multi-valued dependency?,3NF,BCNF,4NF,5NF,3
+DBMS,Normalization,Anomaly prevented by normalization?,Insertion,Deletion,Update,All of above,4
+DBMS,Transactions,ACID property 'A' stands for?,Atomicity,Accuracy,Availability,Authorization,1
+DBMS,Transactions,All or nothing property?,Consistency,Isolation,Atomicity,Durability,3
+DBMS,Transactions,Isolation ensures?,Serializability,Speed,Recovery,Backup,1
+DBMS,Transactions,Durability means?,Data lasts after crash,Data is correct,Data is isolated,None,1
+DBMS,Transactions,State after 'COMMIT'?,Active,Partially Committed,Committed,Failed,3
+DBMS,Transactions,State after 'ROLLBACK'?,Aborted,Active,Committed,None,1
+DBMS,Transactions,Transaction manager handles?,ACID,Query,Files,Security,1
+DBMS,Transactions,Two Phase Locking ensures?,Deadlock freedom,Serializability,Speed,None,2
+DBMS,Transactions,Dirty read is?,Reading uncommitted data,Reading committed,Writing,None,1
+DBMS,Transactions,Deadlock involves?,Circular wait,Fast execution,No waiting,One process,1
+DBMS,Concurrency,Why concurrency?,Throughput,Latency,Utilization,All of above,4
+DBMS,Concurrency,Race condition occurs when?,Simultaneous access changes result,One user access,Read only,None,1
+DBMS,Concurrency,Lock compatible with Shared Lock?,Exclusive,Shared,Update,None,2
+DBMS,Concurrency,Exclusive lock allows?,Read/Write,Read only,Write only,Neither,1
+DBMS,Concurrency,Starvation means?,Process waits indefinitely,Deadlock,Crash,None,1
+DBMS,Concurrency,Wait-Die scheme is for?,Deadlock prevention,Detection,Recovery,Logging,1
+DBMS,Concurrency,Timestamp ordering ensures?,Serializability,Deadlock,Starvation,None,1
+DBMS,Concurrency,Granularity refers to?,Size of data item locked,Time,Speed,Users,1
+DBMS,Concurrency,Thomas Write Rule applies to?,Timestamp ordering,2PL,Validation,None,1
+DBMS,Concurrency,Phantom problem occurs in?,Insert/Delete,Update,Read,None,1
+DBMS,Indexing,Indexing improves?,Retrieval speed,Insert speed,Update speed,Storage,1
+DBMS,Indexing,Dense index has entry for?,Every search key,Some keys,Blocks,Files,1
+DBMS,Indexing,Sparse index has entry for?,Every key,Some keys/blocks,Files,None,2
+DBMS,Indexing,B+ Tree is used for?,Indexing,Sorting,Hashing,None,1
+DBMS,Indexing,Leaf nodes in B+ tree are?,Linked,Separate,Random,None,1
+DBMS,Indexing,Primary index is on?,Ordered key field,Non-ordered,Any field,None,1
+DBMS,Indexing,Secondary index is on?,Non-ordering field,Key field,File,None,1
+DBMS,Indexing,Clustered index changes?,Physical order,Logical order,Table name,None,1
+DBMS,Indexing,Hash index uses?,Hash function,Trees,Lists,None,1
+DBMS,Indexing,Disadvantage of index?,Slower writes,Slower reads,Less space,None,1
+DBMS,NoSQL,NoSQL stands for?,Not Only SQL,No SQL,New SQL,None,1
+DBMS,NoSQL,NoSQL is best for?,Unstructured data,Strict Schema,Complex Joins,Transactions,1
+DBMS,NoSQL,Example of Document Store?,MongoDB,Redis,Cassandra,Neo4j,1
+DBMS,NoSQL,Example of Key-Value Store?,Redis,MongoDB,HBase,Neo4j,1
+DBMS,NoSQL,CAP Theorem C stands for?,Consistency,Capacity,Correction,Code,1
+DBMS,NoSQL,CAP Theorem A stands for?,Availability,Accuracy,Atomicity,None,1
+DBMS,NoSQL,CAP Theorem P stands for?,Partition Tolerance,Performance,Process,None,1
+DBMS,NoSQL,Scaling in NoSQL is typically?,Horizontal,Vertical,Diagonal,None,1
+DBMS,NoSQL,JSON is used in?,Document stores,Graph,Column,None,1
+DBMS,NoSQL,Graph DB example?,Neo4j,Redis,Mongo,HBase,1
+CN,OSI Model,How many layers in OSI?,7,5,4,6,1
+CN,OSI Model,Layer 1 is?,Physical,Data Link,Network,Application,1
+CN,OSI Model,Layer 7 is?,Application,Presentation,Session,Transport,1
+CN,OSI Model,Routers operate at?,Network Layer,Physical,Data Link,Transport,1
+CN,OSI Model,Switches operate at?,Data Link Layer,Network,Physical,Session,1
+CN,OSI Model,TCP/UDP are in?,Transport Layer,Network,Session,App,1
+CN,OSI Model,Encryption happens in?,Presentation,Application,Session,Transport,1
+CN,OSI Model,Logical addressing (IP)?,Network,Data Link,Physical,Transport,1
+CN,OSI Model,MAC addressing?,Data Link,Network,Physical,Transport,1
+CN,OSI Model,Frames are unit of?,Data Link,Network,Physical,Transport,1
+CN,Physical Layer,Transmission unit?,Bit,Frame,Packet,Segment,1
+CN,Physical Layer,Hub operates at?,Physical,Data Link,Network,Transport,1
+CN,Physical Layer,Fiber optics use?,Light,Electricity,Radio,Sound,1
+CN,Physical Layer,Simplex mode?,One direction,Two way,Two way simultaneous,None,1
+CN,Physical Layer,Half-duplex?,"Two way, one at a time",One way,Full time,None,1
+CN,Physical Layer,Topology with central hub?,Star,Bus,Ring,Mesh,1
+CN,Physical Layer,Most reliable topology?,Mesh,Star,Bus,Ring,1
+CN,Physical Layer,Attenuation is?,Loss of signal strength,Noise,Delay,Speed,1
+CN,Physical Layer,Multiplexing?,Combining signals,Splitting,Routing,None,1
+CN,Physical Layer,Coaxial cable uses?,Copper,Glass,Plastic,Air,1
+CN,Data Link Layer,Sublayers of DLL?,MAC and LLC,IP and TCP,Phy and Net,None,1
+CN,Data Link Layer,MAC address length?,48 bits,32 bits,64 bits,128 bits,1
+CN,Data Link Layer,Error detection method?,CRC,HTTP,FTP,DNS,1
+CN,Data Link Layer,CSMA/CD is used in?,Ethernet,WiFi,Token Ring,None,1
+CN,Data Link Layer,Switch creates?,Collision domains,Broadcast domains,Noise,None,1
+CN,Data Link Layer,VLAN stands for?,Virtual LAN,Very LAN,Video LAN,None,1
+CN,Data Link Layer,Bridge connects?,Two LANs,LAN and WAN,Two PCs,None,1
+CN,Data Link Layer,ARP maps?,IP to MAC,MAC to IP,Name to IP,None,1
+CN,Data Link Layer,Sliding Window Protocol?,Flow Control,Routing,Encryption,None,1
+CN,Data Link Layer,HDLC is?,Bit-oriented protocol,Byte-oriented,Character,None,1
+CN,Network Layer,Unit of data?,Packet,Frame,Segment,Bit,1
+CN,Network Layer,IP Address length (IPv4)?,32 bits,48 bits,64 bits,128 bits,1
+CN,Network Layer,IPv6 length?,128 bits,32 bits,64 bits,256 bits,1
+CN,Network Layer,Ping uses which protocol?,ICMP,TCP,UDP,HTTP,1
+CN,Network Layer,NAT stands for?,Network Address Translation,Name Translation,New Address,None,1
+CN,Network Layer,DHCP does what?,Assigns IP dynamically,Routes packets,Resolves names,None,1
+CN,Network Layer,Routing protocol using hop count?,RIP,OSPF,BGP,EIGRP,1
+CN,Network Layer,Link State Protocol example?,OSPF,RIP,BGP,IGRP,1
+CN,Network Layer,TTL prevents?,Loops,Errors,Collisions,Noise,1
+CN,Network Layer,Subnet mask identifies?,Network vs Host,MAC,Port,Protocol,1
+CN,Transport Layer,Unit of data?,Segment,Packet,Frame,Bit,1
+CN,Transport Layer,TCP is?,Connection-oriented,Connectionless,Unreliable,None,1
+CN,Transport Layer,UDP is?,Connectionless,Connection-oriented,Reliable,Slow,1
+CN,Transport Layer,Flow control mechanism?,Sliding Window,Routing,ARP,None,1
+CN,Transport Layer,3-way handshake is used by?,TCP,UDP,IP,ICMP,1
+CN,Transport Layer,Port number identifies?,Process/Service,Host,Network,User,1
+CN,Transport Layer,HTTP port?,80,443,21,25,1
+CN,Transport Layer,HTTPS port?,443,80,22,23,1
+CN,Transport Layer,Checksum provides?,Error detection,Correction,Routing,Addressing,1
+CN,Transport Layer,Congestion control algorithm?,Slow Start,Fast Start,Quick,None,1
+CN,Application Layer,Protocol for email sending?,SMTP,POP3,IMAP,FTP,1
+CN,Application Layer,Protocol for email retrieval?,POP3/IMAP,SMTP,HTTP,DNS,1
+CN,Application Layer,DNS resolves?,Domain name to IP,IP to MAC,MAC to IP,None,1
+CN,Application Layer,FTP stands for?,File Transfer Protocol,File Text,Fast Transfer,None,1
+CN,Application Layer,HTTP is stateless?,Yes,No,Sometimes,Unknown,1
+CN,Application Layer,Telnet is secure?,No,Yes,Maybe,Depends,1
+CN,Application Layer,SSH is replacement for?,Telnet,FTP,HTTP,DNS,1
+CN,Application Layer,URL stands for?,Uniform Resource Locator,Universal,Unified,None,1
+CN,Application Layer,MIME extends?,Email,Web,FTP,DNS,1
+CN,Application Layer,Cookies store?,User state/data,Files,Programs,Viruses,1
+CN,TCP/IP,Layers in TCP/IP model?,4,7,5,6,1
+CN,TCP/IP,Network Interface layer matches OSI?,Phy + Data Link,Network,Transport,App,1
+CN,TCP/IP,Internet layer matches OSI?,Network,Data Link,Transport,Session,1
+CN,TCP/IP,Transport matches OSI?,Transport,Session,Network,App,1
+CN,TCP/IP,Application matches OSI?,"App, Pres, Sess",App only,Pres only,None,1
+CN,TCP/IP,Standard protocol for internet?,TCP/IP,OSI,IPX,AppleTalk,1
+CN,TCP/IP,Loopback address?,127.0.0.1,192.168.1.1,10.0.0.1,0.0.0.0,1
+CN,TCP/IP,Broadcast address?,255.255.255.255,0.0.0.0,127.0.0.1,1.1.1.1,1
+CN,TCP/IP,Private IP range?,192.168.x.x,8.8.8.8,1.1.1.1,All,1
+CN,TCP/IP,Socket is?,IP + Port,IP only,Port only,MAC,1
+CN,Network Security,CIA Triad?,"Confidentiality, Integrity, Availability","Common, Integrity, Access","Confidentiality, Identity, Access",None,1
+CN,Network Security,Firewall filters based on?,Rules/Ports,Content,User,None,1
+CN,Network Security,VPN stands for?,Virtual Private Network,Very Private,Virtual Public,None,1
+CN,Network Security,Symmetric encryption uses?,Same key,Different keys,No key,None,1
+CN,Network Security,Asymmetric encryption uses?,Public/Private keys,One key,No key,None,1
+CN,Network Security,DoS attack?,Denial of Service,Disk OS,Data of Service,None,1
+CN,Network Security,Phishing is?,Social Engineering,Hacking,Virus,Worm,1
+CN,Network Security,SSL/TLS secures?,Transport,Network,Link,Physical,1
+CN,Network Security,Digital Signature verifies?,Sender Identity,Encryption,Routing,None,1
+CN,Network Security,Malware that replicates?,Worm,Trojan,Spyware,Adware,1
+CN,Wireless LAN,Standard for WiFi?,802.11,802.3,802.15,802.5,1
+CN,Wireless LAN,SSID is?,Network Name,Password,Encryption,Router,1
+CN,Wireless LAN,CSMA/CA is used in?,Wireless,Ethernet,Fiber,None,1
+CN,Wireless LAN,Bluetooth standard?,802.15,802.11,802.3,802.16,1
+CN,Wireless LAN,WPA2 is for?,Security,Speed,Range,None,1
+CN,Wireless LAN,Access Point connects?,Wireless to Wired,Wired to Wired,PC to PC,None,1
+CN,Wireless LAN,Ad-hoc mode?,Device to Device,Infrastructure,With AP,None,1
+CN,Wireless LAN,WiMAX standard?,802.16,802.11,802.15,802.20,1
+CN,Wireless LAN,Frequency for WiFi?,2.4 GHz / 5 GHz,100 MHz,900 MHz,None,1
+CN,Wireless LAN,Hidden node problem solved by?,RTS/CTS,Collision Detection,CSMA/CD,None,1
+TOC,Finite Automata,DFA stands for?,Deterministic Finite Automata,Direct FA,Dual FA,None,1
+TOC,Finite Automata,NFA stands for?,Nondeterministic FA,New FA,Non-direct,None,1
+TOC,Finite Automata,Power of DFA vs NFA?,Equivalent,DFA > NFA,NFA > DFA,None,1
+TOC,Finite Automata,FA accepts?,Regular Languages,CFL,CSL,All,1
+TOC,Finite Automata,Tuple definition of FA?,5 tuples,4 tuples,6 tuples,3 tuples,1
+TOC,Finite Automata,Can DFA have multiple transitions for same input?,No,Yes,Sometimes,Maybe,1
+TOC,Finite Automata,Epsilon transition allowed in?,NFA,DFA,Both,Neither,1
+TOC,Finite Automata,Moore machine output depends on?,State only,Input only,Both,None,1
+TOC,Finite Automata,Mealy machine output depends on?,State and Input,State only,Input only,None,1
+TOC,Finite Automata,Dead state is used for?,Rejecting input,Accepting,Looping,None,1
+TOC,Regular Expressions,Used to describe?,Regular Languages,CFL,CSL,All,1
+TOC,Regular Expressions,Operator '*' means?,Kleene Closure,Union,Concat,None,1
+TOC,Regular Expressions,Operator '+' means?,Positive Closure,Kleene,Union,None,1
+TOC,Regular Expressions,a* includes?,"Epsilon, a, aa...","a, aa...",Epsilon only,None,1
+TOC,Regular Expressions,(a+b)* means?,Any string of a and b,a followed by b,a or b,None,1
+TOC,Regular Expressions,Pumping Lemma for RL proves?,Non-regularity,Regularity,Equality,None,1
+TOC,Regular Expressions,Arden's Theorem is for?,Finding RE from FA,Finding FA from RE,Minimizing,None,1
+TOC,Regular Expressions,RE for set of all strings ending in 'a'?,(a+b)*a,a(a+b)*,a*b,None,1
+TOC,Regular Expressions,Can RE describe balanced parentheses?,No,Yes,Maybe,Sometimes,1
+TOC,Regular Expressions,Intersection of two RLs is?,Regular,Non-regular,CFL,None,1
+TOC,Context Free Grammars,CFG generates?,Context Free Languages,Regular,CSL,All,1
+TOC,Context Free Grammars,Format of production?,A -> alpha,alpha -> beta,A -> B,None,1
+TOC,Context Free Grammars,Ambiguous grammar has?,Multiple parse trees,One tree,No tree,None,1
+TOC,Context Free Grammars,Chomsky Normal Form (CNF)?,A->BC or A->a,A->B,A->a,None,1
+TOC,Context Free Grammars,Greibach Normal Form (GNF)?,A->aalpha,A->BC,A->a,None,1
+TOC,Context Free Grammars,Derivation tree also called?,Parse tree,Search tree,Heap,None,1
+TOC,Context Free Grammars,Yield of a tree?,String derived,Root,Height,None,1
+TOC,Context Free Grammars,Unit production?,A -> B,A -> a,A -> epsilon,None,1
+TOC,Context Free Grammars,Null production?,A -> epsilon,A -> B,A -> a,None,1
+TOC,Context Free Grammars,Inherently ambiguous language?,Cannot have unambiguous grammar,Can have,None,Unknown,1
+TOC,Pushdown Automata,PDA accepts?,CFL,Regular,CSL,All,1
+TOC,Pushdown Automata,PDA uses which DS?,Stack,Queue,Tape,List,1
+TOC,Pushdown Automata,DPDA vs NPDA?,NPDA > DPDA,Equivalent,DPDA > NPDA,None,1
+TOC,Pushdown Automata,Transition includes?,"Input, Stack top",Input only,Stack only,None,1
+TOC,Pushdown Automata,Acceptance by?,Final state or Empty stack,Final only,Empty only,None,1
+TOC,Pushdown Automata,Can PDA handle a^n b^n?,Yes,No,Maybe,Unknown,1
+TOC,Pushdown Automata,Can PDA handle a^n b^n c^n?,No,Yes,Maybe,Unknown,1
+TOC,Pushdown Automata,Instantaneous Description (ID) describes?,Config of PDA,Grammar,RE,None,1
+TOC,Pushdown Automata,Push operation?,Add to stack,Remove,Read,None,1
+TOC,Pushdown Automata,Pop operation?,Remove from stack,Add,Read,None,1
+TOC,Turing Machines,TM accepts?,Recursively Enumerable,CFL,Regular,All,1
+TOC,Turing Machines,TM uses?,Infinite Tape,Stack,Queue,Register,1
+TOC,Turing Machines,Head movement?,Left or Right,Left only,Right only,None,1
+TOC,Turing Machines,Universal TM?,Simulates any TM,Fast TM,Small TM,None,1
+TOC,Turing Machines,Halting Problem is?,Undecidable,Decidable,NP,P,1
+TOC,Turing Machines,Church-Turing Thesis?,TM can compute anything computable,TM is weak,TM is physical,None,1
+TOC,Turing Machines,Multi-tape TM equivalent to?,Single tape TM,DFA,PDA,None,1
+TOC,Turing Machines,Nondeterministic TM equivalent to?,Deterministic TM,PDA,DFA,None,1
+TOC,Turing Machines,Linear Bounded Automata accepts?,Context Sensitive,Regular,CFL,None,1
+TOC,Turing Machines,TM tuple count?,7,5,6,4,1
+TOC,Decidability,Decidable problem means?,Algorithm exists to solve always,Sometimes solves,No algorithm,None,1
+TOC,Decidability,Undecidable problem?,No algorithm exists,Hard to solve,Takes time,None,1
+TOC,Decidability,Is Halting Problem decidable?,No,Yes,Maybe,Unknown,1
+TOC,Decidability,Is emptiness of CFL decidable?,Yes,No,Maybe,Unknown,1
+TOC,Decidability,Is equality of CFLs decidable?,No,Yes,Maybe,Unknown,1
+TOC,Decidability,Recursive language?,TM halts on all inputs,Halts on accept only,Loops,None,1
+TOC,Decidability,Recursively Enumerable?,"TM halts if accept, may loop if reject",Halts always,None,None,1
+TOC,Decidability,Complement of Recursive lang is?,Recursive,RE,Undecidable,None,1
+TOC,Decidability,Rice's Theorem concerns?,Properties of RE languages,Sorting,Searching,None,1
+TOC,Decidability,Post Correspondence Problem is?,Undecidable,Decidable,Easy,None,1
+TOC,Complexity Classes,Class P?,Solvable in polynomial time,Exponential,Nondeterministic,None,1
+TOC,Complexity Classes,Class NP?,Verifiable in polynomial time,Solvable P,Hard,None,1
+TOC,Complexity Classes,NP-Complete?,Hardest in NP,Easiest,In P,None,1
+TOC,Complexity Classes,NP-Hard?,At least as hard as NP,In NP,In P,None,1
+TOC,Complexity Classes,If P = NP?,Encryption breaks,Nothing,Computers slow,None,1
+TOC,Complexity Classes,SAT problem is?,NP-Complete,P,Undecidable,None,1
+TOC,Complexity Classes,Traveling Salesman is?,NP-Complete,P,Easy,None,1
+TOC,Complexity Classes,Time complexity of TM?,Steps taken,Tape used,States,None,1
+TOC,Complexity Classes,Space complexity of TM?,Cells visited,Steps,States,None,1
+TOC,Complexity Classes,Big O notation?,Upper bound,Lower bound,Exact,None,1
+TOC,Chomsky Hierarchy,Type 0?,Unrestricted / RE,Context Sensitive,Context Free,Regular,1
+TOC,Chomsky Hierarchy,Type 1?,Context Sensitive,Unrestricted,Regular,CFL,1
+TOC,Chomsky Hierarchy,Type 2?,Context Free,Regular,CSL,RE,1
+TOC,Chomsky Hierarchy,Type 3?,Regular,CFL,CSL,RE,1
+TOC,Chomsky Hierarchy,Accepted by Finite Automata?,Type 3,Type 2,Type 1,Type 0,1
+TOC,Chomsky Hierarchy,Accepted by PDA?,Type 2,Type 3,Type 1,Type 0,1
+TOC,Chomsky Hierarchy,Accepted by LBA?,Type 1,Type 2,Type 3,Type 0,1
+TOC,Chomsky Hierarchy,Accepted by TM?,Type 0,Type 1,Type 2,Type 3,1
+TOC,Chomsky Hierarchy,Which is most restricted?,Type 3,Type 2,Type 1,Type 0,1
+TOC,Chomsky Hierarchy,Which is most powerful?,Type 0,Type 1,Type 2,Type 3,1
+TOC,P vs NP,Reduction is used to?,Prove hardness,Simplify,Solve,None,1
+TOC,P vs NP,Is P subset of NP?,Yes,No,Maybe,Unknown,1
+TOC,P vs NP,Is NP subset of P?,Unknown,Yes,No,Always,1
+TOC,P vs NP,Cook-Levin Theorem?,SAT is NP-Complete,P=NP,Halting,None,1
+TOC,P vs NP,Vertex Cover is?,NP-Complete,P,Linear,None,1
+TOC,P vs NP,Primality Testing is?,P,NP-Complete,Undecidable,None,1
+TOC,P vs NP,Polynomial time means?,O(n^k),O(k^n),O(n!),None,1
+TOC,P vs NP,Exponential time means?,O(k^n),O(n^k),O(log n),None,1
+TOC,P vs NP,Can quantum computers solve NP-C?,Unknown/Unlikely,Yes easily,No,Already did,1
+TOC,P vs NP,Millennium Prize Problem?,P vs NP,Sorting,Searching,Hashing,1
