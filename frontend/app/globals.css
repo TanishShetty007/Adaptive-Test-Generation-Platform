@@ -1,19 +1,49 @@
-﻿@tailwind base;
+@tailwind base;
 @tailwind components;
 @tailwind utilities;
 
 :root {
-  color-scheme: dark;
+  color-scheme: light;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  background: #f8fbff;
 }
 
 body {
   @apply min-h-screen antialiased;
-  color: #e9e7ff;
-  background-color: #06060d;
+  font-family: "Trebuchet MS", "Segoe UI", sans-serif;
+  color: #102033;
+  background-color: #f8fbff;
   background-image:
-    radial-gradient(circle at 10% 10%, rgba(106, 90, 205, 0.24) 0, transparent 34%),
-    radial-gradient(circle at 90% 0%, rgba(30, 41, 89, 0.45) 0, transparent 40%),
-    linear-gradient(155deg, #03030a 0%, #090b1a 40%, #0d1026 100%);
+    radial-gradient(circle at top left, rgba(14, 165, 233, 0.2) 0, transparent 32%),
+    radial-gradient(circle at top right, rgba(249, 115, 22, 0.16) 0, transparent 28%),
+    linear-gradient(180deg, #fdfefe 0%, #f4f8ff 45%, #eef6ff 100%);
 }
 
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  background-image:
+    linear-gradient(rgba(148, 163, 184, 0.08) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(148, 163, 184, 0.08) 1px, transparent 1px);
+  background-size: 32px 32px;
+  mask-image: linear-gradient(180deg, rgba(0, 0, 0, 0.7), transparent 92%);
+}
 
+::selection {
+  background: rgba(14, 165, 233, 0.2);
+  color: #0f172a;
+}
+
+input,
+select,
+button {
+  font: inherit;
+}

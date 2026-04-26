@@ -1,7 +1,7 @@
-﻿"use client";
+"use client";
 
 import { useEffect, useState } from "react";
-import { useRouter, useSearchParams } from "next/navigation";
+import { useRouter } from "next/navigation";
 
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
@@ -30,12 +30,11 @@ type AttemptReview = {
 
 export default function TestPage() {
   const router = useRouter();
-  const params = useSearchParams();
 
   const [token, setToken] = useState<string | null>(null);
   const [subjects, setSubjects] = useState<string[]>([]);
   const [topics, setTopics] = useState<string[]>([]);
-  const [subject, setSubject] = useState(params.get("subject") ?? "");
+  const [subject, setSubject] = useState("");
   const [topic, setTopic] = useState("");
   const [sessionId, setSessionId] = useState<number | null>(null);
   const [question, setQuestion] = useState<CurrentQuestion | null>(null);
@@ -45,6 +44,15 @@ export default function TestPage() {
   const [score, setScore] = useState<number | null>(null);
   const [attempts, setAttempts] = useState<AttemptReview[]>([]);
   const [error, setError] = useState<string | null>(null);
+
+  useEffect(() => {
+    const params = new URLSearchParams(window.location.search);
+    const subjectFromQuery = params.get("subject");
+
+    if (subjectFromQuery) {
+      setSubject(subjectFromQuery);
+    }
+  }, []);
 
   useEffect(() => {
     const t = getToken();
@@ -129,20 +137,23 @@ export default function TestPage() {
   }
 
   return (
-    <main className="mx-auto min-h-screen max-w-5xl p-6 text-violet-50">
-      <div className="mb-6 flex items-center justify-between">
-        <h1 className="text-3xl font-black">Adaptive Test</h1>
-        <Button className="bg-slate-800 hover:bg-slate-700" onClick={() => router.push("/dashboard")}>
+    <main className="mx-auto min-h-screen max-w-5xl p-6 text-slate-900">
+      <div className="mb-6 flex flex-col gap-4 md:flex-row md:items-center md:justify-between">
+        <div>
+          <p className="text-sm font-semibold uppercase tracking-[0.22em] text-sky-600">Smart Session</p>
+          <h1 className="mt-2 text-4xl font-extrabold tracking-[-0.03em]">Adaptive Test</h1>
+        </div>
+        <Button className="bg-white text-slate-700 shadow-none ring-1 ring-slate-200 hover:bg-slate-50" onClick={() => router.push("/dashboard")}>
           Back
         </Button>
       </div>
 
       {status === "setup" && (
         <Card className="space-y-4">
-          <h2 className="text-lg font-bold">Choose Test Scope</h2>
+          <h2 className="text-lg font-bold text-slate-900">Choose Test Scope</h2>
           <div className="grid gap-3 md:grid-cols-2">
             <select
-              className="rounded-xl border border-violet-400/30 bg-slate-900 px-3 py-2"
+              className="rounded-2xl border border-slate-200 bg-slate-50 px-4 py-3 text-slate-900 outline-none transition focus:border-sky-300 focus:bg-white focus:ring-4 focus:ring-sky-100"
               value={subject}
               onChange={(e) => setSubject(e.target.value)}
             >
@@ -154,7 +165,7 @@ export default function TestPage() {
             </select>
 
             <select
-              className="rounded-xl border border-violet-400/30 bg-slate-900 px-3 py-2"
+              className="rounded-2xl border border-slate-200 bg-slate-50 px-4 py-3 text-slate-900 outline-none transition focus:border-sky-300 focus:bg-white focus:ring-4 focus:ring-sky-100"
               value={topic}
               onChange={(e) => setTopic(e.target.value)}
             >
@@ -172,9 +183,9 @@ export default function TestPage() {
 
       {status === "active" && question && (
         <Card className="space-y-4">
-          <p className="text-sm text-violet-200">Question {progress} / 10</p>
-          <h2 className="text-lg font-bold">{question.question_text}</h2>
-          <p className="text-xs text-violet-300">
+          <p className="text-sm font-semibold text-sky-700">Question {progress} / 10</p>
+          <h2 className="text-lg font-bold text-slate-900">{question.question_text}</h2>
+          <p className="text-xs text-slate-500">
             {question.subject_name} / {question.topic_name}
           </p>
 
@@ -185,8 +196,8 @@ export default function TestPage() {
                 onClick={() => setSelected(i)}
                 className={`w-full rounded-xl border px-3 py-2 text-left transition ${
                   selected === i
-                    ? "border-violet-400 bg-violet-500/20"
-                    : "border-violet-400/20 bg-slate-900/70 hover:bg-slate-900"
+                    ? "border-sky-300 bg-sky-50 text-slate-900 ring-4 ring-sky-100"
+                    : "border-slate-200 bg-slate-50 text-slate-700 hover:border-sky-200 hover:bg-white"
                 }`}
               >
                 {opt}
@@ -203,34 +214,34 @@ export default function TestPage() {
       {status === "completed" && (
         <div className="space-y-4">
           <Card className="space-y-4">
-            <h2 className="text-xl font-bold">Test Completed</h2>
+            <h2 className="text-xl font-bold text-slate-900">Test Completed</h2>
             <p>
-              Your score: <span className="font-black text-violet-200">{score}%</span>
+              Your score: <span className="font-black text-sky-600">{score}%</span>
             </p>
             <div className="flex gap-2">
               <Button onClick={() => router.push("/dashboard")}>Go to Dashboard</Button>
-              <Button className="bg-emerald-700 hover:bg-emerald-600" onClick={downloadPdf}>
+              <Button className="bg-gradient-to-r from-emerald-500 to-teal-500" onClick={downloadPdf}>
                 Download Study Guide
               </Button>
             </div>
           </Card>
 
           <Card className="space-y-4">
-            <h3 className="text-lg font-bold">Attempt Review (Correct/Wrong)</h3>
-            {attempts.length === 0 && <p className="text-sm text-violet-300">No review data available.</p>}
+            <h3 className="text-lg font-bold text-slate-900">Attempt Review (Correct/Wrong)</h3>
+            {attempts.length === 0 && <p className="text-sm text-slate-500">No review data available.</p>}
             <div className="space-y-3">
               {attempts.map((item) => (
-                <div key={item.order_index} className="rounded-xl border border-violet-400/20 bg-slate-900/70 p-4">
+                <div key={item.order_index} className="rounded-2xl border border-slate-200 bg-slate-50/90 p-4">
                   <div className="mb-2 flex items-center justify-between gap-3">
-                    <p className="text-sm text-violet-200">Q{item.order_index + 1} • {item.subject_name} / {item.topic_name}</p>
+                    <p className="text-sm text-slate-600">Q{item.order_index + 1} • {item.subject_name} / {item.topic_name}</p>
                     <Badge label={item.is_correct ? "Correct" : "Wrong"} tone={item.is_correct ? "strong" : "weak"} />
                   </div>
-                  <p className="mb-3 text-sm">{item.question_text}</p>
-                  <div className="space-y-1 text-sm">
+                  <p className="mb-3 text-sm text-slate-900">{item.question_text}</p>
+                  <div className="space-y-1 text-sm text-slate-600">
                     <p>
                       Your answer: {item.selected_option_index !== null ? item.options[item.selected_option_index] : "Not answered"}
                     </p>
-                    <p className="text-emerald-300">
+                    <p className="text-emerald-600">
                       Correct answer: {item.options[item.correct_option_index]}
                     </p>
                   </div>
@@ -241,9 +252,7 @@ export default function TestPage() {
         </div>
       )}
 
-      {error && <p className="mt-4 text-sm text-rose-300">{error}</p>}
+      {error && <p className="mt-4 text-sm text-rose-600">{error}</p>}
     </main>
   );
 }
-
-

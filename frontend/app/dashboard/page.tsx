@@ -1,4 +1,4 @@
-﻿"use client";
+"use client";
 
 import { useEffect, useMemo, useState } from "react";
 import { motion } from "framer-motion";
@@ -54,16 +54,26 @@ export default function DashboardPage() {
   );
 
   if (loading) {
-    return <main className="p-8 text-violet-100">Loading dashboard...</main>;
+    return <main className="p-8 text-slate-700">Loading dashboard...</main>;
   }
 
   return (
-    <main className="mx-auto min-h-screen max-w-7xl p-6 text-violet-50">
-      <div className="mb-6 flex items-center justify-between">
-        <h1 className="text-3xl font-black">Student Dashboard</h1>
+    <main className="mx-auto min-h-screen max-w-7xl p-6 text-slate-900">
+      <div className="mb-6 flex flex-col gap-4 md:flex-row md:items-center md:justify-between">
+        <div>
+          <p className="text-sm font-semibold uppercase tracking-[0.22em] text-sky-600">Performance Overview</p>
+          <h1 className="mt-2 text-4xl font-extrabold tracking-[-0.03em]">Student Dashboard</h1>
+          <p className="mt-2 text-sm text-slate-500">A brighter analytics view for quick subject trends and next actions.</p>
+        </div>
         <div className="flex gap-2">
           <Button onClick={() => router.push("/test")}>Start Test</Button>
-          <Button className="bg-slate-800 hover:bg-slate-700" onClick={() => { clearToken(); router.push("/"); }}>
+          <Button
+            className="bg-white text-slate-700 shadow-none ring-1 ring-slate-200 hover:bg-slate-50"
+            onClick={() => {
+              clearToken();
+              router.push("/");
+            }}
+          >
             Logout
           </Button>
         </div>
@@ -71,29 +81,34 @@ export default function DashboardPage() {
 
       <motion.div className="grid gap-5 md:grid-cols-3" initial={{ opacity: 0 }} animate={{ opacity: 1 }}>
         <Card className="md:col-span-2">
-          <h2 className="mb-4 text-lg font-bold">Subject Performance</h2>
+          <h2 className="mb-4 text-lg font-bold text-slate-900">Subject Performance</h2>
           <div className="h-72">
             <ResponsiveContainer width="100%" height="100%">
               <BarChart data={subjectChartData}>
-                <CartesianGrid strokeDasharray="3 3" stroke="#312e81" />
-                <XAxis dataKey="name" stroke="#c4b5fd" />
-                <YAxis domain={[0, 100]} stroke="#c4b5fd" />
+                <CartesianGrid strokeDasharray="3 3" stroke="#dbeafe" />
+                <XAxis dataKey="name" stroke="#64748b" />
+                <YAxis domain={[0, 100]} stroke="#64748b" />
                 <Tooltip
-                  contentStyle={{ backgroundColor: "#020617", border: "1px solid #4338ca", color: "#ede9fe" }}
+                  contentStyle={{
+                    backgroundColor: "#ffffff",
+                    border: "1px solid #cbd5e1",
+                    borderRadius: "16px",
+                    color: "#0f172a",
+                  }}
                 />
-                <Bar dataKey="score" fill="#8b5cf6" radius={[8, 8, 0, 0]} />
+                <Bar dataKey="score" fill="#0ea5e9" radius={[10, 10, 0, 0]} />
               </BarChart>
             </ResponsiveContainer>
           </div>
         </Card>
 
         <Card>
-          <h2 className="mb-4 text-lg font-bold">Subjects</h2>
+          <h2 className="mb-4 text-lg font-bold text-slate-900">Subjects</h2>
           <div className="space-y-2">
             {subjects.map((subject) => (
               <button
                 key={subject}
-                className="w-full rounded-xl border border-violet-400/25 bg-slate-900/70 px-3 py-2 text-left text-sm hover:bg-slate-900"
+                className="w-full rounded-2xl border border-slate-200 bg-slate-50 px-3 py-3 text-left text-sm font-medium text-slate-700 transition hover:border-sky-200 hover:bg-sky-50"
                 onClick={() => router.push(`/test?subject=${encodeURIComponent(subject)}`)}
               >
                 {subject}
@@ -103,11 +118,11 @@ export default function DashboardPage() {
         </Card>
 
         <Card>
-          <h2 className="mb-4 text-lg font-bold">Weak Areas</h2>
+          <h2 className="mb-4 text-lg font-bold text-slate-900">Weak Areas</h2>
           <div className="space-y-2">
             {(analytics?.weak_areas ?? []).map((m, idx) => (
               <div key={`${m.subject_name}-${m.topic_name}-${idx}`} className="flex items-center justify-between">
-                <p className="text-sm">
+                <p className="text-sm text-slate-700">
                   {m.subject_name}
                   {m.topic_name ? ` > ${m.topic_name}` : ""}
                 </p>
@@ -115,17 +130,17 @@ export default function DashboardPage() {
               </div>
             ))}
             {(analytics?.weak_areas ?? []).length === 0 && (
-              <p className="text-sm text-violet-300">No weak areas yet.</p>
+              <p className="text-sm text-slate-500">No weak areas yet.</p>
             )}
           </div>
         </Card>
 
         <Card>
-          <h2 className="mb-4 text-lg font-bold">Strong Areas</h2>
+          <h2 className="mb-4 text-lg font-bold text-slate-900">Strong Areas</h2>
           <div className="space-y-2">
             {(analytics?.strong_areas ?? []).map((m, idx) => (
               <div key={`${m.subject_name}-${m.topic_name}-${idx}`} className="flex items-center justify-between">
-                <p className="text-sm">
+                <p className="text-sm text-slate-700">
                   {m.subject_name}
                   {m.topic_name ? ` > ${m.topic_name}` : ""}
                 </p>
@@ -133,17 +148,17 @@ export default function DashboardPage() {
               </div>
             ))}
             {(analytics?.strong_areas ?? []).length === 0 && (
-              <p className="text-sm text-violet-300">No strong areas yet.</p>
+              <p className="text-sm text-slate-500">No strong areas yet.</p>
             )}
           </div>
         </Card>
 
         <Card className="md:col-span-1">
-          <h2 className="mb-4 text-lg font-bold">Topic Snapshot</h2>
+          <h2 className="mb-4 text-lg font-bold text-slate-900">Topic Snapshot</h2>
           <div className="space-y-2">
             {(analytics?.topic_overview ?? []).slice(0, 8).map((m, idx) => (
-              <div key={`${m.subject_name}-${m.topic_name}-${idx}`} className="flex items-center justify-between text-sm">
-                <span className="truncate">{m.subject_name} / {m.topic_name}</span>
+              <div key={`${m.subject_name}-${m.topic_name}-${idx}`} className="flex items-center justify-between gap-3 text-sm">
+                <span className="truncate text-slate-700">{m.subject_name} / {m.topic_name}</span>
                 <Badge label={`${m.average_score}%`} />
               </div>
             ))}
@@ -153,5 +168,3 @@ export default function DashboardPage() {
     </main>
   );
 }
-
-
